@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
+
+html{
+    font-size: 62.5%;
+}
+body {
+    background-color: #d3d3d3;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+header{
+    background-color: #d3d3d3;
+    color: green;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    
+}
+
+header li {
+    margin-left:  10px;
+    font-size: 1.5rem;
+}
+a { 
+    color: black;
+    text-decoration: none;
+}
+.bannerIndex{
+    position: relative;
+    width: 100%;
+    height: 400px;
+    display: block;
+    overflow: hidden;
+    margin-bottom: 40PX;
+
+}
+.bannerIndex img{
+    width: 100%;
+    height: 100%;       
+    object-fit: cover;  
+}
+.bannerIndex h2{
+    position: absolute;
+    top: 50%;       
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    z-index: 1000;
+    
+    color:white;
+
+    font-size: 3rem;    
+    text-align: center;
+    width: 90%;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+section h2 {
+    font-size: 2.8rem;
+    color: black;
+    text-align: center; 
+    margin-bottom: 30px;
+}
+nav{
+    display: flex;
+    align-items: center;
+}
+h1{
+    font-family: "Oswald", sans-serif; 
+    margin-left: 0;
+    font-size: 4rem;
+}
+h2{
+    margin: 50px 10px;
+    color: black;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 3rem;
+}
+h3{
+    font-family:"Archivo", sans-serif;
+    font-weight: 200;
+}
+h4{
+    font-family:"Archivo", sans-serif;
+}
+ul{
+    font-family:"Archivo", sans-serif;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+
+}
+.boton{
+    background-color: green;
+    color: white ;
+    font-weight: bold;
+    margin: 10px ;
+    font-size: 1rem;
+    padding: 5px;
+}
+.BOXMODEL{
+    color: red;
+    width: 50%;
+    height: 500px;
+    border: solid 2px white;
+    border-radius: 35px;
+    padding: 20px 35px
+}
+
+.Padreflex{
+
+    display: flex;
+    flex-direction: row; 
+    
+}
+.Padreflex div{
+    width: 250px;
+    height: 250px;
+    background-color: hotpink;
+    border: solid 2px white;
+}
+header h1 {
+    margin: 0;
+    margin-bottom: 15px;
+}
+header a h1 {
+    color: green; 
+    line-height: 1.2;
+    text-align: left;
+}
+
+article p{
+    border: solid 2px white;
+    color: black;
+    font-size: 1.6rem;
+    line-height: 1.6;
+    text-align: left;
+    margin: 15px;
+}
+.sectionIndexProductos article{ 
+    border: solid 2px white;
+    padding: 10px;
+    text-align: center;
+    justify-content: space-evenly;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+.seccion-destacada h2{
+    color: black;
+    font-size: 3rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.seccion-destacada div {
+    border: 2px solid white; 
+    max-width: 800px; 
+    margin: 0 auto; 
+    margin-bottom: 50px; 
+    padding: 20px 30px; 
+    border-radius: 10px; 
+    background-color: rgba(255, 255, 255, 0.5);
+}
+.seccion-destacada p{
+    color: black;
+    font-size: 1.5rem;
+    font-weight: bold;
+    line-height: 1.4;
+    text-align: center;
+    margin: 0;
+    border: solid 2px white;
+
+}
+.sectionIndexProductos article img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+
+}
+.contactoIndex{
+    display: flex;
+    flex-direction: row;
+    margin-top: 60px;
+}
+
+.preguntacontacto{
+    text-align: center;
+    color: green;
+    font-weight: bold;
+
+}
+.formulariocontacto{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.textocontacto, .formulariocontacto{
+    width: 50%;
+    padding: 30px;
+}
+form div{
+    display: flex;
+    flex-direction: column;
+}
+.Emailytema{
+    display: flex;
+    flex-direction:  row;
+}
+.carrusel-inner{
+    height: 500px;
+    object-fit: cover;
+}
+@media (max-width:768px){
+    header{
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 15px;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 2.5rem; 
+        line-height: 1.2;
+        text-align: left;
+    }
+    ul{
+        flex-direction: column;
+    }
+    h1{
+        text-align: center;
+    }
+    .bannerIndex{
+        height: 200px;
+    }
+    .sectionIndexProductos{
+        flex-direction: column;
+        align-items:center ;
+    }
+    .Padreflex{
+        width: 100%;
+    }
+    .sectionIndexProductos article{
+        width: 90%;
+        margin-bottom: 20px;
+    }
+    nav ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .bannerIndex h2 {
+        font-size: 3rem; }
+    .carrusel-inner img{
+        height: 250px;
+    }
+}
+.container{
+    border: solid 1px black;
+    height:50vh;
+}
+.container div{
+    border: solid 1px black;
+    height: 200PX;
+
+}
+
+
