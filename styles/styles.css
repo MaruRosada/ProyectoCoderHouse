@@ -49,9 +49,9 @@ a {
 }
 .bannerIndex h2{
     position: absolute;
-    top: 50%;       
+    top: 15%;       
     left: 50%;
-    transform: translate(-50%, -50%);
+    transform: translateX(-50%);
     margin: 0;
     z-index: 1000;
     
@@ -62,6 +62,7 @@ a {
     width: 90%;
     text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
 }
+
 section h2 {
     font-size: 2.8rem;
     color: black;
@@ -85,7 +86,7 @@ h2{
 }
 h3{
     font-family:"Archivo", sans-serif;
-    font-weight: 200;
+    font-weight: 400px;
 }
 h4{
     font-family:"Archivo", sans-serif;
@@ -155,7 +156,7 @@ article p{
 }
 .seccion-destacada h2{
     color: black;
-    font-size: 3rem;
+    font-size: 2.2rem;
     font-weight: bold;
     text-align: center;
     margin-bottom: 30px;
@@ -171,9 +172,9 @@ article p{
 }
 .seccion-destacada p{
     color: black;
-    font-size: 1.5rem;
-    font-weight: bold;
-    line-height: 1.4;
+    font-size: 1.1rem;
+    font-weight: normal;
+    line-height: 1.6;
     text-align: center;
     margin: 0;
     border: solid 2px white;
@@ -219,6 +220,85 @@ form div{
     height: 500px;
     object-fit: cover;
 }
+.container.my-5{
+    height: auto;
+    margin-bottom: 80px !important;
+}
+.card-img-top {
+    height: 300px; 
+    object-fit: cover; 
+}
+
+
+
+
+footer {
+    color: white;
+    background-color: #666666 ; 
+    padding: 40px 0;
+    border-top: 1px solid #ccc; 
+    border-bottom: 1px solid #ccc; 
+    margin-top: 50px; 
+}
+
+.footer-contenedor {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;        
+    max-width: 90%;             
+    margin: 0 auto;               
+    gap: 30px;                      
+    padding: 0 20px;
+}
+
+.columna-footer {
+    width: 28%; 
+    min-width: 250px;
+}
+
+.columna-footer h3 {
+    color: white;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    margin-top: 0;
+}
+
+.columna-footer p {
+    color: #bdc3c7;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin: 0;         
+    margin-bottom: 5px;  
+}
+
+
+.redes-iconos {
+    display: flex;
+    gap: 15px; 
+    margin-top: 10px;
+}
+
+.redes-iconos .icono {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    width: 45px;             
+    height: 45px;            
+    border-radius: 50%;      
+    border: 1px solid #bdc3c7; 
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: all 0.3s ease; 
+}
+
+.redes-iconos .icono:hover {
+    border-color: #28a745;
+    color: #28a745;
+}
+
 @media (max-width:768px){
     header{
         flex-direction: row;
@@ -261,15 +341,18 @@ form div{
     .carrusel-inner img{
         height: 250px;
     }
+    .footer-contenedor {
+        flex-direction: column; 
+        text-align: center;   
+        align-items: center;
+        gap: 40px;
+    }
+    .columna-footer{
+        width: 100% ;
+        min-width: 100% ;
+        padding: 0 15px;
+    }
+    .redes-iconos {
+        justify-content: center; 
+    }
 }
-.container{
-    border: solid 1px black;
-    height:50vh;
-}
-.container div{
-    border: solid 1px black;
-    height: 200PX;
-
-}
-
-
