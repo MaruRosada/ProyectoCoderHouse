@@ -1,0 +1,30 @@
+@use "variables" as *;
+
+.bannerIndex{
+    position: relative;
+    width: 100%;
+    height: 400px;
+    display: block;
+    overflow: hidden;
+    margin-bottom: 40PX;
+    img{
+        width: 100%;
+        height: 100%;       
+        object-fit: cover;  
+    }
+    h2{
+        position: absolute;
+        top: 15%;       
+        left: 50%;
+        transform: translateX(-50%);
+        margin: 0;
+        z-index: 1000;
+        
+        color:$color-blanco;
+
+        font-size: 3rem;    
+        text-align: center;
+        width: 90%;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    }
+}

@@ -1,0 +1,43 @@
+@use "variables" as *; 
+
+.contactoIndex{
+    display: flex;
+    flex-direction: row;
+    margin-top: 60px;
+}
+.preguntacontacto{
+    text-align: center;
+    color: green;
+    font-weight: bold;
+
+}
+.formulariocontacto{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.textocontacto, .formulariocontacto{
+    width: 50%;
+    padding: 30px;
+}
+
+form div{
+    display: flex;
+    flex-direction: column;
+}
+.Emailytema{
+    display: flex;
+    flex-direction:  row;
+}
+.carrusel-inner{
+    height: 500px;
+    object-fit: cover;
+}
+.container.my-5{
+    height: auto;
+    margin-bottom: 80px !important;
+}
+.card-img-top {
+    height: 300px; 
+    object-fit: cover; 
+}
